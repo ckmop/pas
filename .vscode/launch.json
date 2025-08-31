@@ -1,0 +1,15 @@
+{
+    "version": "2.0.0",
+    "configurations": [
+ 
+        {
+            "name": "Pascal Launch",
+            "type": "gdb",
+            "request": "launch",
+            "target": "${workspaceRoot}\\${fileBasenameNoExtension}.exe",
+            "cwd": "${workspaceFolder}",
+            "preLaunchTask": "compile",
+            "terminal": ""
+        }
+    ]
+}
