@@ -16,9 +16,9 @@ This is a minimal Pascal project containing a single program file: `program Hell
   This produces `program Hello;.exe` and `program Hello;.o` in the same directory.
 - **Execution**: Run the compiled executable:
   ```sh
-  ./program Hello;.exe
+  ./ "program Hello;.exe"
   ```
-  (On Windows, double-click or run in terminal.)
+  (On Windows, you can also double-click the file or run `"program Hello;.exe"` in a terminal.)
 
 ## Conventions & Patterns
 - The Pascal file uses the standard `program ... begin ... end.` structure.
